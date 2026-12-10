@@ -1,0 +1,99 @@
+<?php
+if ($_GET['p']=='link1'){
+ if (isset($_GET['id'])){
+  $cat_id = $_GET['id'];
+    $query_cat = mysqli_query($conn, "SELECT * FROM link1_cat where cat_id = $cat_id")or die(mysql_error());
+    $data_cat = mysqli_fetch_array($query_cat);
+    $query = mysqli_query($conn, "SELECT * FROM link1 where cat_id = $cat_id")or die(mysql_error());
+   ?>
+<div class="post animated fadeInDown">
+  <div class="">
+    <div class="title">
+      <h3 class="tag"> <?php echo $data_cat['category']; ?></h3>
+          <div class="info">
+             <?php 
+             while ($data = mysqli_fetch_array($query)){
+              ?>
+            <span class="separator"><a  href="<?php echo $data['url']; ?>" target=_blank style="font-size: small;"><?php echo $data['url']; ?></a>
+              <hr>
+            </span><?php } ?>
+            </div>
+    </div>
+  </div>
+  </div>
+  <?php 
+ }       
+elseif (isset($_GET['view'])){
+            $query = mysqli_query($conn, "SELECT * FROM link1 JOIN link1_cat ON link1.cat_id = link1_cat.cat_id order by category desc")or die(mysql_error());
+  $no = 1;
+  ?>
+<div class="post animated fadeInDown">
+  <!--<div class="info">-->
+    <h3>General Link </h3>
+    <table id="example" class="display " style="width:100%;">
+      <thead>
+        <tr>
+          <th># No</th>
+          <th>URL</th>
+          <th>Category</th>
+        </tr>
+      </thead>
+      <tbody>
+      <?php 
+      while ($data = mysqli_fetch_array($query)){ ?>
+        <tr>
+          <td ><?php echo $no++; ?></td>
+          <td><a href="<?php echo $data['url']; ?>" target=_blank><?php echo $data['url']; ?></a></td>
+          <td><?php echo $data['category']; ?></td>
+        </tr>
+        <?php }  ?>
+      </tbody>
+<!--</div>-->
+</div>
+<?php
+        }
+
+ else {
+?>
+<div class="post animated fadeInDown">
+  <div class="post-title">
+      <h3><a href="?p=link1&view">General Link</a></h3>
+  </div>
+<div class="info">
+  <div class="p_part">
+      
+                <?php
+    $query = mysqli_query($conn, "SELECT * FROM link1_cat order by cat_id desc")or die(mysql_error());
+    while ($data = mysqli_fetch_array($query)){
+     ?>
+               <span class="separator"><a href="?p=link1&id=<?php echo $data['cat_id']; ?>" title="<?php echo $data['category']; ?>" class="" style="font-size:smaller;"><?php echo $data['category']; ?></a>
+
+                </span><hr>
+                
+            <?php } ?>
+    
+  </div>
+  </div>
+<div class="post-footer">
+                <div class="meta">
+                    <div class="info">
+                        <!--<a class="tag" href="?add_link1_cat">Add Category</a><a class="tag" href="?add_link1">Add Link</a>
+                        <a class="tag" href="?manage_link1">Manage Link</a>-->
+                    </div>
+                </div>
+            </div>
+    
+</div>
+        <?php }
+        
+           }?>
+
+<div class="post animated fadeInDown" >
+  <div class="info">
+    <div class="meta">
+      <div class="">
+          <a class="tag" href="?p=link1" style="font-size: small;">Link 1</a>
+      </div>
+    </div>
+  </div>
+</div>

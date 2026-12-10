@@ -1,0 +1,6 @@
+<div class="page_404">
+
+                <h1>404</h1>
+                <h2>Page Not Found</h2>
+                <p>Sorry, this page does not exist.</p><p>You can head back to <a href=index.php>homepage</a>.</p>
+            </div>

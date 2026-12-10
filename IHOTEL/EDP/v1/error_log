@@ -1,0 +1,16 @@
+[25-Jun-2022 12:52:41 UTC] PHP Notice:  Undefined index: username in /home/ihotelba/edp.ihotelbatam.com/v1/part/navbar.php on line 3
+[25-Jun-2022 12:52:41 UTC] PHP Notice:  Undefined index: level in /home/ihotelba/edp.ihotelbatam.com/v1/part/navbar.php on line 21
+[25-Jun-2022 12:52:41 UTC] PHP Notice:  Undefined index: level in /home/ihotelba/edp.ihotelbatam.com/v1/part/navbar.php on line 38
+[25-Jun-2022 12:52:41 UTC] PHP Notice:  Undefined index: level in /home/ihotelba/edp.ihotelbatam.com/v1/edp.php on line 15
+[25-Jun-2022 12:52:46 UTC] PHP Notice:  Undefined index: p in /home/ihotelba/edp.ihotelbatam.com/v1/edp.php on line 16
+[25-Jun-2022 12:52:46 UTC] PHP Notice:  Undefined index: p in /home/ihotelba/edp.ihotelbatam.com/v1/edp.php on line 27
+[25-Jun-2022 12:52:46 UTC] PHP Notice:  Undefined index: p in /home/ihotelba/edp.ihotelbatam.com/v1/edp.php on line 30
+[25-Jun-2022 12:52:46 UTC] PHP Notice:  Undefined index: p in /home/ihotelba/edp.ihotelbatam.com/v1/edp.php on line 33
+[25-Jun-2022 12:52:46 UTC] PHP Notice:  Undefined index: p in /home/ihotelba/edp.ihotelbatam.com/v1/edp.php on line 47
+[25-Jun-2022 12:52:46 UTC] PHP Notice:  Undefined index: p in /home/ihotelba/edp.ihotelbatam.com/v1/edp.php on line 79
+[25-Jun-2022 12:52:46 UTC] PHP Notice:  Undefined index: p in /home/ihotelba/edp.ihotelbatam.com/v1/edp.php on line 118
+[25-Jun-2022 12:52:50 UTC] PHP Notice:  Undefined index: status in /home/ihotelba/edp.ihotelbatam.com/v1/mod/task/form.php on line 23
+[25-Jun-2022 13:02:01 UTC] PHP Notice:  Undefined index: username in /home/ihotelba/edp.ihotelbatam.com/v1/part/navbar.php on line 3
+[25-Jun-2022 13:02:01 UTC] PHP Notice:  Undefined index: level in /home/ihotelba/edp.ihotelbatam.com/v1/part/navbar.php on line 21
+[25-Jun-2022 13:02:01 UTC] PHP Notice:  Undefined index: level in /home/ihotelba/edp.ihotelbatam.com/v1/part/navbar.php on line 38
+[25-Jun-2022 13:02:01 UTC] PHP Notice:  Undefined index: level in /home/ihotelba/edp.ihotelbatam.com/v1/edp.php on line 15
